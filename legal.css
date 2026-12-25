@@ -1,0 +1,22 @@
+:root{--ink:#10183f;--bg:#f6f8ff;--card:#fff;--soft:#e8edfc;--mu:#56608f;--line:rgba(16,24,63,.12);--blue:#2f55f4;--or:#f06a28;box-sizing:border-box;color-scheme:light}
+[data-t=dark]{--ink:#eef1ff;--bg:#0b1230;--card:#151f4d;--soft:#10183f;--mu:#9aa6d6;--line:rgba(255,255,255,.13);color-scheme:dark}
+[data-t=dark] article a,[data-t=dark] footer a{color:#aabaff}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.bar{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 18px;border-radius:99px;background:color-mix(in srgb,var(--card) 68%,transparent);backdrop-filter:blur(18px) saturate(1.6);border:1px solid var(--line);box-shadow:0 8px 30px rgba(16,24,63,.08)}
+.br{display:flex;align-items:center;gap:9px;font:800 18px 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
+.lg{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#ffd49a,var(--or));display:grid;place-items:center;color:#10183f}
+img.lg{background:none;border-radius:0;display:block;flex:none}
+.ac{display:flex;gap:8px;align-items:center}
+.tg{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);font:inherit;color:var(--ink);background:transparent;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;border-radius:99px;font-size:15px;font-weight:700;background:var(--blue);color:white;box-shadow:0 8px 24px rgba(47,85,244,.3)}
+.wrap{max-width:944px;margin:auto;padding:0 22px}
+.paper{margin:110px auto 70px;padding:clamp(24px,5vw,54px);background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:0 16px 45px #10183f0c}
+h1,h2{font-family:'Bricolage Grotesque',sans-serif;line-height:1.05;letter-spacing:-.03em;font-weight:800}
+h1{font-size:clamp(36px,5vw,60px);margin:0 0 10px}h2{font-size:24px;margin:34px 0 8px}
+.date{color:var(--mu)}article a,footer a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mu);font-size:15px}
+@media(max-width:520px){.wrap{padding:0 16px}.paper{border-radius:20px;margin-bottom:40px}.bar{padding-left:10px}.ac .btn{padding:9px 12px}.br{font-size:15px}}
+@media(max-width:380px){.ac .btn{display:none}}

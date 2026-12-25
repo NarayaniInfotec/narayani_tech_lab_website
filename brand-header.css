@@ -1,0 +1,18 @@
+.br .brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.12;
+}
+.br .brand-name {
+  white-space: nowrap;
+}
+.br .brand-tagline {
+  font: 500 11px/1.2 'DM Sans', system-ui, sans-serif;
+  letter-spacing: .01em;
+  color: var(--mu);
+  white-space: nowrap;
+}
+@media (max-width: 520px) {
+  .br .brand-tagline { font-size: 10px; }
+}
