@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f8ff">
+  <meta name="description" content="Narayani Tech Lab is a software engineering studio in India building maintainable .NET software, databases and AI automation for growing businesses.">
+  <link rel="canonical" href="https://narayanitechlab.com/about.html">
+  <title>About | Narayani Tech Lab</title>
+  <link rel="icon" type="image/png" href="ntl-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="legal.css">
+  <link rel="stylesheet" href="brand-header.css">
+  <link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="site-footer.css"></head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <header><div class="bar">
+    <a class="br" href="index.html#top"><img class="lg" src="ntl-website-icon.png" alt="" width="32" height="32"><span class="brand-copy"><span class="brand-name">Narayani Tech Lab</span><span class="brand-tagline">Where ideas become systems.</span></span></a>
+    <nav class="about-nav" aria-label="Main navigation">
+      <a href="index.html#services">Services</a><a href="index.html#showcase">Projects</a><a href="index.html#solutions">Solutions</a><a href="index.html#steps">Process</a><a href="about.html" aria-current="page">About</a>
+    </nav>
+    <div class="ac"><button class="tg" id="tg" type="button" aria-label="Toggle light or dark theme">◐</button><a href="index.html#contact" class="btn">Start a project</a>
+      <details class="about-menu"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="index.html#services">Services</a><a href="index.html#showcase">Projects</a><a href="index.html#solutions">Solutions</a><a href="index.html#steps">Process</a><a href="about.html" aria-current="page">About</a><a href="index.html#contact">Contact</a></nav></details>
+    </div>
+  </div></header>
+  <main id="top" class="about-wrap">
+    <section class="about-hero">
+      <p class="eyebrow">About Narayani Tech Lab</p>
+      <h1>An engineering partner, <em>not just a vendor</em></h1>
+      <p>We are a software studio in India. We build web apps, databases and AI automation in .NET, and we work directly with business owners and operations teams.</p>
+    </section>
+    <section class="about-section belief">
+      <div><p class="eyebrow">Our belief</p><h2>Technology should serve the business</h2>
+        <p>Narayani Tech Lab was built on a simple idea. Software exists to make a business run better.</p>
+        <p>We start by understanding your process, build only what you need, and hand over clean, documented code that your team can maintain and extend.</p>
+      </div>
+      <dl class="facts"><div><dt>Based in</dt><dd>India</dd></div><div><dt>Focus</dt><dd>.NET, data and AI</dd></div><div><dt>Reply time</dt><dd>Within one business day</dd></div><div><dt>After launch</dt><dd>Support and training included</dd></div></dl>
+    </section>
+    <section class="about-section">
+      <p class="eyebrow">Principles</p><h2>How we work</h2>
+      <div class="about-grid">
+        <article><span>01</span><h3>Maintainable code</h3><p>We write code your team can read, run and extend.</p></article>
+        <article><span>02</span><h3>Plain language</h3><p>We explain trade-offs in terms a business owner can decide on.</p></article>
+        <article><span>03</span><h3>Only what you need</h3><p>We focus the scope on the features your business needs.</p></article>
+        <article><span>04</span><h3>Available after delivery</h3><p>We stay reachable for fixes, questions and the next feature.</p></article>
+      </div>
+    </section>
+    <section class="about-section">
+      <p class="eyebrow">Toolbox</p><h2>The technology we use</h2>
+      <div class="about-grid">
+        <article><h3>.NET 10</h3><p>Blazor and ASP.NET Core, with MudBlazor interfaces.</p></article>
+        <article><h3>SQL and NoSQL</h3><p>SQL Server, MySQL, PostgreSQL and MongoDB.</p></article>
+        <article><h3>AI and LLMs</h3><p>Ollama, OpenAI and ML.NET for practical automation.</p></article>
+        <article><h3>Cloud</h3><p>Azure, AWS or on-premise, depending on your needs.</p></article>
+      </div>
+    </section>
+    <section class="about-cta"><h2>Let’s talk about your project</h2><p>Tell us what slows your business down and we will take it from there.</p><a href="index.html#contact" class="btn">Start a project ↗</a></section>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div><a class="br" href="index.html#top"><img class="lg" src="ntl-website-icon.png" alt="" width="32" height="32"><span class="brand-copy"><span class="brand-name">Narayani Tech Lab</span><span class="brand-tagline">Where ideas become systems.</span></span></a><p>Software, data and AI for growing businesses.</p></div>
+      <div><h3>Explore</h3><a href="index.html#services">Services</a><a href="index.html#tour">Product tour</a><a href="index.html#steps">Process</a><a href="index.html#faq">FAQ</a><a href="about.html">About us</a></div>
+      <div><h3>Contact</h3><a href="mailto:contact@narayanitechlab.com">contact@narayanitechlab.com</a><a href="index.html#contact">Send an enquiry</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Narayani Tech Lab, India</span><span>.NET · SQL · AI</span><span><a href="terms.html">Terms &amp; conditions</a> · <a href="privacy.html">Privacy policy</a></span></div>
+  </div>
+</footer>
+  <script src="legal.js"></script>
+  <script> document.querySelectorAll('.about-menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));</script>
+</body>
+</html>

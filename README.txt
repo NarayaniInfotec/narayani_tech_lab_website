@@ -1,11 +1,16 @@
 Narayani Tech Lab website
 
-Open index.html in a browser or serve this folder using a static web server.
-Keep the HTML, CSS, JavaScript and narayani-mark-v2.svg files together.
-Terms and privacy pages are terms.html and privacy.html.
+Open index.html or serve this folder with a static web server.
 
-Brand assets
-- narayani-mark-v2.svg: scalable app mark and website favicon
-- narayani-logo-v2.svg: horizontal logo with tagline
-- brand-v2/: PNG app icons, Windows ICO and product home-screen image
-- export-brand-v2.py: regenerates PNG and ICO assets using Pillow and Windows Segoe UI fonts
+Pages
+- index.html: home
+- about.html: About us
+- terms.html and privacy.html: legal pages
+
+Shared assets
+- site-footer.css: full responsive footer
+- brand-header.css: brand name and tagline
+- ntl-website-icon.png and ntl-favicon.png: current circular NTL branding
+
+The brand-assets folder contains downloadable icon archives. It is optional
+for running the website.
